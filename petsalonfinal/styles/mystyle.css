@@ -1,0 +1,88 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fdfdfd;
+  color: #333;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  color: #2a9d8f;
+}
+
+.hero {
+  background: url("../images/groupofdogs.jpg") center/cover no-repeat;
+  height: 80vh;
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+}
+
+.btn-primary {
+  background-color: #2a9d8f;
+  border: none;
+}
+.btn-primary:hover {
+  background-color: #21867a;
+}
+
+.table-dark th {
+  background-color: #264653;
+}
+
+footer {
+  background-color: #264653;
+  color: white;
+}
+
+/* Optional helper if you want manual invalid highlighting */
+.is-invalid { border: 2px solid red; }
+
+/* Smooth transition for theme change */
+body, .transition-bg, .navbar, footer, .form-control, .form-select, table, .card, .bg-light, .bg-white {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Light Mode (default) */
+body[data-theme="light"] {
+  background-color: #f8f9fa;
+  color: #212529;
+}
+body[data-theme="light"] .navbar {
+  background-color: #ffffff !important;
+}
+
+/* Dark Mode */
+body[data-theme="dark"] {
+  background-color: #121212;
+  color: #f1f1f1;
+}
+body[data-theme="dark"] .navbar,
+body[data-theme="dark"] .bg-light,
+body[data-theme="dark"] .bg-white,
+body[data-theme="dark"] form,
+body[data-theme="dark"] section,
+body[data-theme="dark"] footer,
+body[data-theme="dark"] .card {
+  background-color: #1f1f1f !important;
+  color: #f1f1f1 !important;
+}
+body[data-theme="dark"] .form-control,
+body[data-theme="dark"] .form-select {
+  background-color: #2c2c2c;
+  color: #fff;
+  border-color: #444;
+}
+body[data-theme="dark"] table {
+  background-color: #2a2a2a;
+  color: #fff;
+}
+body[data-theme="dark"] .table-dark th {
+  background-color: #343a40;
+}
+body[data-theme="dark"] .btn-primary {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+}
+body[data-theme="dark"] .btn-secondary {
+  background-color: #6c757d;
+  border-color: #6c757d;
+}

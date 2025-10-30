@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pet Salon | Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./styles/mystyle.css">
+</head>
+<body data-theme="light">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm transition-bg">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold text-primary" href="index.html">🐾 Pet Salon</a>
+
+      <!-- Dark Mode Toggle -->
+      <button id="themeToggle" class="btn btn-outline-secondary ms-3">🌙 Dark Mode</button>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="registration.html">Registration</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero text-center text-white d-flex flex-column justify-content-center align-items-center transition-bg">
+    <h1 class="display-4 fw-bold">Welcome to Pet Salon</h1>
+    <p class="lead mb-4">SDGKU inspired services ✨</p>
+    <a href="registration.html" class="btn btn-light btn-lg">Register Your Pet</a>
+  </header>
+
+  <!-- Services Preview -->
+  <section class="container my-5 text-center transition-bg">
+    <h2 class="text-primary mb-4">Our Top Services</h2>
+    <div class="row">
+      <div class="col-md-3 mb-4">
+        <img src="images/grooming.jpg" class="img-fluid rounded mb-3" alt="Grooming">
+        <h5>Grooming</h5>
+      </div>
+      <div class="col-md-3 mb-4">
+        <img src="images/pettraining.jpg" class="img-fluid rounded mb-3" alt="Training">
+        <h5>Training</h5>
+      </div>
+      <div class="col-md-3 mb-4">
+        <img src="images/petcheckup.jpg" class="img-fluid rounded mb-3" alt="Checkup">
+        <h5>Vet Checkup</h5>
+      </div>
+    </div>
+  </section>
+
+  <footer class="text-center py-3 bg-dark text-white transition-bg">
+    <p class="mb-0">&copy; 2025 Pet Salon | All Rights Reserved</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="./scripts/theme.js"></script>
+</body>
+</html>
